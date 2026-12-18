@@ -1,0 +1,157 @@
+﻿LAB 01
+Lab Topic: Interfacing of LEDs with Arduino Uno
+Aim: Interfacing of LEDs with Arduino Uno.
+
+Objective 1: To familiarize with Arduino UNO Microcontroller: The Brain of an Embedded System.
+Link: Not provided in the links sheet.
+
+Objective 2: To build our first external circuit and control it from the Arduino
+Link: https://www.tinkercad.com/things/1NgCBcUbK72-amc-exp-1-obj-2
+
+Objective 3: To create a two-LED circuit that blinks alternatively.
+Link: https://www.tinkercad.com/things/24yNESS0kwz-amc-exp-1-obj-3
+
+Objective 4: Create an Arduino Sketch to light up three LEDs in sequence for one second.
+Link: https://www.tinkercad.com/things/0h5cKYPKYNc-amc-exp-1-obj-4
+
+Objective 5: Adaptation of a simple 4-bit LED binary counter.
+Link: https://www.tinkercad.com/things/2spd2nyJo0a-amc-exp-1-obj-5
+
+LAB 02
+Lab Topic: Interfacing of LEDs with Arduino Uno
+Aim: Interfacing of LEDs with Arduino Uno.
+
+Objective 1: Create an Arduino Sketch to control the intensity of one or more LEDs.
+Link: https://www.tinkercad.com/things/ce33bVDaDCC-exp-2-obj-1
+
+Objective 2: SOS LED Signaling using Arduino
+Link: https://www.tinkercad.com/things/8MVcH9knged-exp-2-obj-2
+
+Objective 3: Design a Knight Rider using Arduino
+Link: https://www.tinkercad.com/things/6FOhaZyvhrL-exp-2-obj-3
+
+LAB 03
+Lab Topic: Push Buttons, LED Control and Mini Piano
+Aim: Working with Digital and analog Input and Implementation of LED circuits using push buttons.
+
+Objective 1: To understand the concept of pull-up and pull-down resistor and interfacing a push button to control an LED.
+Link: https://www.tinkercad.com/things/flEGk2hov2u-exp-3-obj-1
+
+Objective 2: To utilize the push button as a toggle switch.
+Link: https://www.tinkercad.com/things/2gO59WN4Lpu-exp-3-obj-2
+
+Objective 3: To control the variation in brightness in LED by using two push buttons (increment in the brightness through one push button and decrement the brightness through other push button).
+Link: https://www.tinkercad.com/things/9KpPGbqXeeL-exp-3-obj-3
+
+Objective 4: Implementation of a mini piano using push buttons and Buzzer.
+Link: https://www.tinkercad.com/things/fURscqU0at6-exp-3-obj-4
+
+LAB 04
+Lab Topic: Potentiometer and Light Dependent Resistor (LDR)
+Aim: Reading the analog values and interfacing of potentiometers and light-detecting sensors using Arduino Uno.
+
+Objective 1: Interfacing a potentiometer to control the LED brightness in proportion to the potentiometer reading.
+Link: https://www.tinkercad.com/things/f9MDs7MRyUR-exp-4-obj-1
+
+Objective 2: Interfacing a Light Dependent Resistor (LDR) to turn on an LED under low light conditions and display the LDR readings on the serial monitor.
+Link: https://www.tinkercad.com/things/3CsOIkyYjXH-exp-4-obj-2
+
+Objective 3: Practical application of LDR in street light control. (If the light is on, the green LED is turned on. If the light is off, the red LED is on.
+Link: https://www.tinkercad.com/things/lmGOX5wqOZs-exp-4-obj-3
+
+Objective 4: Implementation of a synchronized audible sound with the variation of light.
+Link: https://www.tinkercad.com/things/9dGnmm1O3mb-exp-4-obj-4
+
+LAB 05
+Lab Topic: Temperature, Tilt and Soil Moisture Sensors
+Aim: Measurement of temperature, soil moisture with suitable sensors and tilt sensor interfaced with an Arduino UNO and display the readings on the serial monitor.
+
+Objective 1: Familiarization of Temperature sensor (TMP36) and interfacing it with Arduino uno. Display the Temperature on the Serial Monitor.
+Link: https://www.tinkercad.com/things/fr6FtJd1hU3-exp-5-obj-1
+
+Objective 2: Introduction to TILT switch. Interfacing tilt sensor with Arduino.
+Link: https://www.tinkercad.com/things/9xAJXQmSOfV-exp-5-obj-2
+
+Objective 3: To build a visual indicator, in which in the upright position, the Green LED is illuminated. If the system is tilted, then the red LED is illuminated.
+Link: https://www.tinkercad.com/things/hxD6FauZnXA-exp-5-obj-3
+
+Objective 4: To interface a soil moisture sensor with Arduino UNO, measure the moisture level of soil, and display the corresponding moisture status on the Serial Monitor.
+Link: https://www.tinkercad.com/things/j2yZhHP7d4s-exp-5-obj-4
+
+LAB 06
+Lab Topic: Servo Motor Control and Light-Level Indication
+Aim: To interface and control a servo motor with Arduino for light-level indication.
+
+Objective 1: Familiarization of Servomotor, Comparison with other motors, and Interfacing of servo motor with Arduino
+Link: https://www.tinkercad.com/things/6ks3lI0Xx5N-exp-6-obj-1
+
+Objective 2A: Controlling Servo Motor with and without potentiometer. (With potentiometer)
+Link: https://www.tinkercad.com/things/1aAFXpkbrka-exp-6-obj-2a
+
+Objective 2B: Controlling Servo Motor with and without potentiometer. (Without potentiometer)
+Link: https://www.tinkercad.com/things/jGAA3wSPiXX-exp-6-obj-2b
+
+Objective 3: Implementation of a visual Dial which indicates the environmental light conditions.
+Link: https://www.tinkercad.com/things/axtdb0gUCXS-exp-6-obj-3
+
+LAB 07
+Lab Topic: LCD and DHT22 Temperature and Humidity Sensor
+Aim: Interfacing of Temperature and humidity sensor (DHT 22) with Arduino uno and LCD.
+
+Objective 1: Introduction to Liquid Crystal Display (LCD). Interfacing LCD with Arduino.
+Link: https://wokwi.com/projects/480632219400941569
+
+Objective 2: To create and display custom characters in LCD using Arduino
+Link: https://wokwi.com/projects/480632891184925697
+
+Objective 3: Familiarization of Temperature and humidity sensor (DHT 22) and interfacing DHT 22 with Arduino uno.
+Link: https://wokwi.com/projects/480633843096056833
+
+Objective 4: Interfacing of Temperature and humidity sensor (DHT 22) with Arduino uno and LCD.
+Link: https://wokwi.com/projects/480635304110857217
+
+LAB 08
+Lab Topic: DC Motors and L293D Motor Driver
+Aim: Interfacing and Control of DC Motors Using Arduino and L293D Motor Driver.
+
+Note: The links sheet lists these under Lab 8. The URLs say exp-9.
+
+Objective 1: To control two DC motors sequentially using Arduino and the L293D motor driver.
+Link: https://www.tinkercad.com/things/lhymoUAB8V6-amc-exp-9-obj-1
+
+Objective 2: To control the speed of a DC motor using a potentiometer.
+Link: https://www.tinkercad.com/things/8nTHGPln6BC-amc-exp-9-obj-2
+
+Objective 3: Controlling DC motor with pushbutton.
+Link: https://www.tinkercad.com/things/5qv2GuFvYRH-amc-exp-9-obj-3
+
+LAB 09
+Lab Topic: Seven-Segment Display and RGB LED
+Aim: Interfacing and Controlling a Seven-Segment Display and RGB LED Using Arduino UNO.
+
+Note: The links sheet lists these under Lab 9. The URLs say exp-10.
+
+Objective 1: To interface a seven-segment display with Arduino UNO and display numerical digits (0–9).
+Link: https://www.tinkercad.com/things/6f44XcEOlgm-amc-exp-10-obj-1
+
+Objective 2: To implement an automatic up/down counter (0–9 and 9–0) using a seven-segment display and push buttons.
+Link: https://www.tinkercad.com/things/cEAYXrB9DXX-amc-exp-10-obj-2
+
+Objective 3: To interface an RGB LED with Arduino UNO and generate different colours by controlling the Red, Green, and Blue LED channels using PWM signals.
+Link: https://www.tinkercad.com/things/5hfTqL6SJXw-amc-exp-10-obj-3
+
+Objective 4: To interface and control both a seven-segment display and an RGB LED simultaneously, displaying numerical digits while changing the RGB LED colours according to the displayed number.
+Link: https://www.tinkercad.com/things/9biW6PYr8Lg-amc-exp-10-obj-4
+
+LAB 10
+Lab Topic: Stepper Motor Direction and Step Control
+Aim: Controlling number of steps per revolutions of a stepper motor with high precision.
+
+Objective 1: Familiarization of Stepper motor, and Interfacing of stepper motor with Arduino.
+Link: Not provided in the links sheet.
+
+Objective 2: Direction control of stepper motor using a pushbutton as toggle switch.
+Link: Not provided in the links sheet.
+
+Objective 3: Controlling number of steps per revolutions of a stepper motor with high precision.
+Link: Not provided in the links sheet.
